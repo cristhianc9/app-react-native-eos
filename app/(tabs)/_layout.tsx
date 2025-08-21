@@ -40,6 +40,27 @@ export default function TabLayout() {
           tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
         }}
       />
+      <Tabs.Screen
+        name="concatenator"
+        options={{
+          title: 'Concatenador',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="text.bubble" color={color} />,
+        }}
+      />
+      <Tabs.Screen
+        name="movements"
+        options={{
+          title: 'Movimientos',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="list.bullet" color={color} />,
+        }}
+      />
+      <Tabs.Screen
+        name="publishEvent"
+        options={{
+          title: 'Publicar Evento',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
+        }}
+      />
     </Tabs>
   );
 }

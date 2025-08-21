@@ -37,3 +37,53 @@ yarn-error.*
 *.tsbuildinfo
 
 app-example
+
+# Amplify
+amplify/
+# End of Amplify Content
+aws-exports.js
+awsconfiguration.json
+amplifyconfiguration.json
+amplify-build-config.json
+amplify-gradle-config.json
+amplifytools.xcconfig
+
+# Build artifacts
+*.apk
+*.aab
+*.ipa
+*.dSYM.zip
+*.js.map
+
+# Profiling files
+*.hprof
+*.prof
+*.heapdump
+
+# Log files
+*.log
+
+# Test coverage
+coverage/
+
+# Editor directories and files
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vspscc
+*.vssscc
+*.pidb
+*.log
+*.scc
+*.tr
+*.psess
+*.vsp
+*.vspx
+*.vsix
+*.vsixlangpack
+*.vsixmanifest
+*.vssettings
+*.vstemplate
